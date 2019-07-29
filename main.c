@@ -1,9 +1,9 @@
 #include <stdio.h>
 
 void
-TriangleLeftAscending(int terms)
+TriangleLeftAscending(int length)
 {
-    for (int i = 1; i <= terms; ++i)
+    for (int i = 1; i <= length; ++i)
     {
         for (int j = 0; j < i; ++j) { printf("* "); }
         printf("\n");
@@ -13,12 +13,12 @@ TriangleLeftAscending(int terms)
 int
 main()
 {
-    int terms;
+    int length;
 
-    printf("Terms: ");
-    scanf("%d", &terms);
+    printf("Length: ");
+    scanf("%d", &length);
 
-    TriangleLeftAscending(terms);
+    TriangleLeftAscending(length);
 
     return 0;
 }
